@@ -1,0 +1,31 @@
+date,day_of_week,total_revenue,total_orders,avg_order_value,top_item_1,top_item_2,top_item_3,breakfast_revenue,lunch_revenue,dinner_revenue,new_customers,returning_customers,cancelled_orders,discount_given,staff_count,table_turnover_rate,peak_hour,weather,notes
+2026-05-01,Friday,22359.98,60,372.67,Makki Di Roti,Sarson Ka Saag,Lassi,3419.93,7499.11,11440.94,19,41,0,90.86,12,2.6,20:00,Rainy,Festival day
+2026-05-02,Saturday,29386.15,80,367.33,Sarson Ka Saag,Tandoori Chicken,Lassi,5356.58,10430.67,13598.9,31,49,0,1184.25,10,2.1,21:00,Humid,Slow morning
+2026-05-03,Sunday,37546.19,102,368.1,Chole Bhature,Makki Di Roti,Tandoori Chicken,5791.7,12561.21,19193.28,35,67,2,757.22,11,2.6,21:00,Cloudy,Normal day
+2026-05-04,Monday,23451.93,63,372.25,Tandoori Chicken,Chole Bhature,Sarson Ka Saag,2413.35,8467.55,12571.03,17,46,3,1091.84,9,4.1,19:00,Clear,Normal day
+2026-05-05,Tuesday,23023.77,62,371.35,Makki Di Roti,Lassi,Chole Bhature,3344.73,8193.5,11485.54,31,31,2,388.74,8,3.7,20:00,Cloudy,Slow morning
+2026-05-06,Wednesday,20503.14,55,372.78,Chole Bhature,Makki Di Roti,Tandoori Chicken,4025.61,7673.06,8804.47,17,38,3,947.7,11,3.5,19:00,Clear,Festival day
+2026-05-07,Thursday,23991.44,65,369.1,Lassi,Makki Di Roti,Tandoori Chicken,4243.49,7663.84,12084.11,20,45,2,225.66,11,3.5,20:00,Humid,Corporate lunch orders
+2026-05-08,Friday,23879.17,65,367.37,Makki Di Roti,Tandoori Chicken,Chole Bhature,4323.6,7721.86,11833.71,31,34,1,194.04,8,2.1,13:00,Rainy,Festival day
+2026-05-09,Saturday,37728.2,102,369.88,Chole Bhature,Lassi,Makki Di Roti,5921.77,13239.81,18566.62,51,51,0,864.75,4,4.3,13:00,Rainy,Normal day
+2026-05-10,Sunday,31677.16,86,368.34,Lassi,Makki Di Roti,Chole Bhature,4522.9,13372.93,13781.33,38,48,3,506.15,10,4.7,13:00,Cloudy,Slow morning
+2026-05-11,Monday,19563.74,53,369.13,Makki Di Roti,Sarson Ka Saag,Lassi,2983.66,7578.47,9001.61,16,37,2,881.4,6,4.9,14:00,Rainy,Corporate lunch orders
+2026-05-12,Tuesday,18372.1,50,367.44,Sarson Ka Saag,Tandoori Chicken,Chole Bhature,1863.73,7779.8,8728.57,11,39,1,182.01,7,2.4,19:00,Sunny,Festival day
+2026-05-13,Wednesday,20577.75,56,367.46,Makki Di Roti,Lassi,Sarson Ka Saag,3018.56,7599.49,9959.7,16,40,2,901.99,4,4.0,19:00,Cloudy,Slow morning
+2026-05-14,Thursday,21425.4,58,369.4,Chole Bhature,Lassi,Sarson Ka Saag,3832.77,9180.19,8412.44,26,32,3,393.34,7,3.2,19:00,Sunny,Normal day
+2026-05-15,Friday,20771.68,56,370.92,Sarson Ka Saag,Lassi,Tandoori Chicken,3189.64,6899.93,10682.11,17,39,3,479.0,12,4.8,14:00,Humid,Normal day
+2026-05-16,Saturday,29914.33,81,369.31,Sarson Ka Saag,Chole Bhature,Tandoori Chicken,4994.21,9493.67,15426.45,24,57,0,9.49,9,2.6,13:00,Cloudy,Slow morning
+2026-05-17,Sunday,29615.44,80,370.19,Sarson Ka Saag,Chole Bhature,Makki Di Roti,5857.1,8984.83,14773.51,18,62,1,721.26,10,4.1,13:00,Rainy,Weekend rush
+2026-05-18,Monday,23416.81,63,371.7,Makki Di Roti,Lassi,Tandoori Chicken,3453.57,7102.07,12861.17,21,42,2,857.3,10,4.6,21:00,Clear,Festival day
+2026-05-19,Tuesday,19297.05,52,371.1,Chole Bhature,Tandoori Chicken,Lassi,2478.42,5982.4,10836.23,25,27,0,318.45,9,4.1,21:00,Clear,Festival day
+2026-05-20,Wednesday,20129.41,54,372.77,Sarson Ka Saag,Makki Di Roti,Lassi,2731.24,6818.97,10579.2,17,37,3,532.84,4,3.8,20:00,Clear,Corporate lunch orders
+2026-05-21,Thursday,21406.3,58,369.07,Tandoori Chicken,Makki Di Roti,Chole Bhature,3365.79,8825.86,9214.65,13,45,2,781.47,11,2.8,20:00,Sunny,Normal day
+2026-05-22,Friday,21129.15,57,370.69,Tandoori Chicken,Lassi,Makki Di Roti,3556.25,7773.86,9799.04,19,38,2,43.28,11,4.5,13:00,Cloudy,Slow morning
+2026-05-23,Saturday,27313.79,74,369.11,Chole Bhature,Lassi,Makki Di Roti,2934.46,11067.76,13311.57,21,53,0,1121.56,4,3.7,19:00,Cloudy,Busy evening
+2026-05-24,Sunday,36236.92,98,369.76,Sarson Ka Saag,Lassi,Makki Di Roti,3847.52,15516.71,16872.69,43,55,3,1125.93,7,4.1,14:00,Humid,Weekend rush
+2026-05-25,Monday,23115.08,63,366.91,Lassi,Sarson Ka Saag,Tandoori Chicken,4602.38,8642.16,9870.54,27,36,1,1023.51,12,4.5,14:00,Rainy,Busy evening
+2026-05-26,Tuesday,20327.06,55,369.58,Makki Di Roti,Chole Bhature,Tandoori Chicken,2677.64,8063.98,9585.44,27,28,1,267.46,8,3.5,21:00,Clear,Normal day
+2026-05-27,Wednesday,19068.39,52,366.7,Tandoori Chicken,Sarson Ka Saag,Makki Di Roti,2973.37,6830.26,9264.76,24,28,0,683.86,12,4.2,21:00,Humid,Slow morning
+2026-05-28,Thursday,23803.61,64,371.93,Chole Bhature,Tandoori Chicken,Makki Di Roti,2589.86,7616.39,13597.36,30,34,2,860.33,7,3.7,19:00,Sunny,Festival day
+2026-05-29,Friday,17766.47,48,370.13,Makki Di Roti,Lassi,Tandoori Chicken,2666.05,6038.44,9061.98,13,35,0,815.18,11,4.6,19:00,Humid,Busy evening
+2026-05-30,Saturday,38273.79,104,368.02,Sarson Ka Saag,Makki Di Roti,Tandoori Chicken,4015.6,11854.82,22403.37,31,73,1,35.55,6,3.9,13:00,Clear,Festival day

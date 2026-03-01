@@ -1,0 +1,31 @@
+date,day_of_week,total_revenue,total_orders,avg_order_value,top_item_1,top_item_2,top_item_3,breakfast_revenue,lunch_revenue,dinner_revenue,new_customers,returning_customers,cancelled_orders,discount_given,staff_count,table_turnover_rate,peak_hour,weather,notes
+2026-03-01,Sunday,27342.08,129,211.95,Idli Sambar,Filter Coffee,Masala Dosa,3725.88,10563.98,13052.22,47,82,3,309.49,11,3.7,20:00,Sunny,Normal day
+2026-03-02,Monday,18628.26,87,214.12,Idli Sambar,Masala Dosa,Medu Vada,2215.5,7106.54,9306.22,43,44,0,479.2,4,4.7,19:00,Sunny,Busy evening
+2026-03-03,Tuesday,17944.44,84,213.62,Medu Vada,Idli Sambar,Masala Dosa,2638.93,6124.04,9181.47,31,53,0,757.3,6,4.7,13:00,Rainy,Normal day
+2026-03-04,Wednesday,17119.87,80,214.0,Idli Sambar,Filter Coffee,Masala Dosa,1920.49,6592.97,8606.41,22,58,0,164.28,9,4.0,21:00,Humid,Busy evening
+2026-03-05,Thursday,15921.04,75,212.28,Masala Dosa,Idli Sambar,Medu Vada,2510.05,4809.05,8601.94,34,41,2,209.4,7,2.3,21:00,Clear,Corporate lunch orders
+2026-03-06,Friday,19124.23,90,212.49,Filter Coffee,Idli Sambar,Uttapam,2226.08,7196.75,9701.4,33,57,2,432.15,10,2.2,13:00,Humid,Normal day
+2026-03-07,Saturday,31869.99,150,212.47,Filter Coffee,Masala Dosa,Medu Vada,5236.69,10777.86,15855.44,46,104,2,834.88,4,2.8,14:00,Sunny,Corporate lunch orders
+2026-03-08,Sunday,25263.67,119,212.3,Filter Coffee,Masala Dosa,Idli Sambar,3717.44,10888.57,10657.66,29,90,2,409.69,4,2.6,14:00,Humid,Festival day
+2026-03-09,Monday,15045.25,71,211.9,Idli Sambar,Filter Coffee,Uttapam,2916.85,5416.27,6712.13,33,38,0,319.5,6,4.6,14:00,Cloudy,Weekend rush
+2026-03-10,Tuesday,16060.83,75,214.14,Medu Vada,Idli Sambar,Filter Coffee,2845.37,5602.09,7613.37,25,50,1,273.81,11,2.1,14:00,Sunny,Busy evening
+2026-03-11,Wednesday,15252.1,72,211.83,Idli Sambar,Filter Coffee,Uttapam,2321.62,6084.48,6846.0,26,46,0,213.34,10,4.8,13:00,Humid,Festival day
+2026-03-12,Thursday,18259.89,86,212.32,Masala Dosa,Idli Sambar,Medu Vada,3390.48,8077.75,6791.66,23,63,3,735.23,12,3.5,14:00,Clear,Corporate lunch orders
+2026-03-13,Friday,17353.43,81,214.24,Uttapam,Filter Coffee,Medu Vada,2489.32,7418.58,7445.53,31,50,1,794.76,10,3.3,21:00,Sunny,Busy evening
+2026-03-14,Saturday,22841.48,107,213.47,Filter Coffee,Medu Vada,Idli Sambar,4188.81,9866.83,8785.84,30,77,0,798.46,11,3.4,21:00,Humid,Normal day
+2026-03-15,Sunday,31644.11,149,212.38,Masala Dosa,Filter Coffee,Uttapam,3367.43,13344.88,14931.8,68,81,0,1159.15,7,4.5,19:00,Sunny,Corporate lunch orders
+2026-03-16,Monday,17099.76,80,213.75,Masala Dosa,Medu Vada,Filter Coffee,1774.88,7296.43,8028.45,30,50,0,551.58,8,4.0,21:00,Rainy,Festival day
+2026-03-17,Tuesday,18517.93,87,212.85,Uttapam,Idli Sambar,Masala Dosa,3545.24,6269.21,8703.48,39,48,2,717.87,12,3.4,21:00,Humid,Normal day
+2026-03-18,Wednesday,15703.32,74,212.21,Masala Dosa,Idli Sambar,Medu Vada,1731.92,4785.06,9186.34,28,46,3,579.5,7,2.8,13:00,Rainy,Slow morning
+2026-03-19,Thursday,18751.22,88,213.08,Medu Vada,Filter Coffee,Idli Sambar,2861.2,8137.44,7752.58,40,48,0,875.34,6,3.8,19:00,Clear,Weekend rush
+2026-03-20,Friday,18492.28,87,212.55,Medu Vada,Filter Coffee,Uttapam,3253.3,6399.03,8839.95,30,57,1,164.79,6,3.2,21:00,Clear,Weekend rush
+2026-03-21,Saturday,25325.66,119,212.82,Filter Coffee,Masala Dosa,Medu Vada,3510.65,8452.25,13362.76,47,72,3,441.89,7,4.5,21:00,Humid,Busy evening
+2026-03-22,Sunday,32363.63,152,212.92,Masala Dosa,Filter Coffee,Idli Sambar,5172.58,12550.39,14640.66,65,87,3,879.65,8,4.3,13:00,Rainy,Slow morning
+2026-03-23,Monday,14759.86,69,213.91,Idli Sambar,Uttapam,Medu Vada,2366.89,6144.93,6248.04,34,35,2,277.04,7,2.4,14:00,Clear,Slow morning
+2026-03-24,Tuesday,17352.58,81,214.23,Uttapam,Masala Dosa,Filter Coffee,2039.37,7026.39,8286.82,17,64,2,680.33,7,3.1,14:00,Humid,Busy evening
+2026-03-25,Wednesday,18776.44,88,213.37,Masala Dosa,Medu Vada,Filter Coffee,2697.09,7744.29,8335.06,40,48,3,19.59,5,2.8,20:00,Cloudy,Festival day
+2026-03-26,Thursday,17334.79,81,214.01,Idli Sambar,Filter Coffee,Uttapam,3047.54,5337.85,8949.4,24,57,0,373.6,8,4.0,20:00,Cloudy,Corporate lunch orders
+2026-03-27,Friday,18432.57,87,211.87,Medu Vada,Idli Sambar,Filter Coffee,1861.09,8074.1,8497.38,35,52,2,435.13,10,2.7,13:00,Humid,Slow morning
+2026-03-28,Saturday,23102.4,109,211.95,Idli Sambar,Masala Dosa,Medu Vada,4225.93,8878.09,9998.38,42,67,0,935.55,11,3.7,21:00,Sunny,Weekend rush
+2026-03-29,Sunday,28257.83,133,212.46,Filter Coffee,Masala Dosa,Medu Vada,2906.97,9578.57,15772.29,57,76,0,280.31,8,3.6,21:00,Clear,Festival day
+2026-03-30,Monday,18303.82,86,212.84,Medu Vada,Uttapam,Filter Coffee,3221.21,5737.53,9345.08,26,60,0,62.02,10,4.6,14:00,Rainy,Normal day

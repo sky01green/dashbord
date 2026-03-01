@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RestaurantIQ – Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+
+<body class="dashboard-page">
+
+    <div class="bg-orb orb1"></div>
+    <div class="bg-orb orb2"></div>
+    <div class="bg-orb orb3"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <span>🍽️</span>
+            <span>Restaurant<span class="accent">IQ</span></span>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="/" class="nav-item">⬆️ Upload New CSV</a>
+            <a href="/dashboard" class="nav-item active">📊 Dashboard</a>
+            <a href="/download/sample" class="nav-item">📄 Sample CSV</a>
+        </nav>
+
+        <!-- History Section -->
+        <div class="sidebar-history" style="margin-top: 24px; flex: 1;">
+            <p
+                style="font-size: 0.75rem; color: var(--text-muted); padding-left: 8px; margin-bottom: 8px; text-transform: uppercase; font-weight: 600;">
+                History</p>
+            <select id="history-select"
+                style="width: 100%; background: rgba(255,255,255,0.05); color: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-family: 'Inter'; font-size: 0.85rem; outline: none; cursor: pointer;">
+                <option value="">Loading previous uploads...</option>
+            </select>
+        </div>
+
+        <div class="sidebar-footer">
+            <span id="last-updated">Loading...</span>
+        </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="dashboard-main">
+        <header class="dash-header">
+            <div>
+                <h1 class="dash-title">Analytics Dashboard</h1>
+                <p class="dash-sub">Real-time insights from your restaurant data</p>
+            </div>
+            <a href="/" class="btn-primary small">⬆️ Upload New CSV</a>
+        </header>
+
+        <!-- KPI Cards -->
+        <section class="kpi-grid" id="kpi-grid">
+            <div class="kpi-card glass-card" id="kpi-revenue">
+                <div class="kpi-icon">💰</div>
+                <div class="kpi-label">Total Revenue</div>
+                <div class="kpi-value" id="v-revenue">--</div>
+                <div class="kpi-sub" id="s-revenue">Avg per day: --</div>
+            </div>
+            <div class="kpi-card glass-card" id="kpi-orders">
+                <div class="kpi-icon">🧾</div>
+                <div class="kpi-label">Total Orders</div>
+                <div class="kpi-value" id="v-orders">--</div>
+                <div class="kpi-sub" id="s-orders">Avg per day: --</div>
+            </div>
+            <div class="kpi-card glass-card" id="kpi-aov">
+                <div class="kpi-icon">📈</div>
+                <div class="kpi-label">Avg Order Value</div>
+                <div class="kpi-value" id="v-aov">--</div>
+                <div class="kpi-sub" id="s-aov">Per transaction</div>
+            </div>
+            <div class="kpi-card glass-card" id="kpi-customers">
+                <div class="kpi-icon">👥</div>
+                <div class="kpi-label">Total Customers</div>
+                <div class="kpi-value" id="v-customers">--</div>
+                <div class="kpi-sub" id="s-customers">New vs Returning</div>
+            </div>
+        </section>
+
+        <!-- Charts row 1 -->
+        <section class="charts-grid">
+            <div class="chart-card glass-card wide">
+                <div class="chart-header">
+                    <h3>💵 Daily Revenue Trend</h3>
+                    <span class="chart-badge">Line Chart</span>
+                </div>
+                <div class="chart-wrap"><canvas id="chart-revenue"></canvas></div>
+            </div>
+            <div class="chart-card glass-card">
+                <div class="chart-header">
+                    <h3>🍳 Revenue by Meal Period</h3>
+                    <span class="chart-badge">Doughnut</span>
+                </div>
+                <div class="chart-wrap"><canvas id="chart-meal"></canvas></div>
+            </div>
+        </section>
+
+        <!-- Charts row 2 -->
+        <section class="charts-grid">
+            <div class="chart-card glass-card">
+                <div class="chart-header">
+                    <h3>🧾 Daily Orders</h3>
+                    <span class="chart-badge">Bar Chart</span>
+                </div>
+                <div class="chart-wrap"><canvas id="chart-orders"></canvas></div>
+            </div>
+            <div class="chart-card glass-card">
+                <div class="chart-header">
+                    <h3>🏆 Top Menu Items</h3>
+                    <span class="chart-badge">Horizontal Bar</span>
+                </div>
+                <div class="chart-wrap"><canvas id="chart-items"></canvas></div>
+            </div>
+            <div class="chart-card glass-card">
+                <div class="chart-header">
+                    <h3>👥 New vs Returning Customers</h3>
+                    <span class="chart-badge">Stacked Bar</span>
+                </div>
+                <div class="chart-wrap"><canvas id="chart-customers"></canvas></div>
+            </div>
+        </section>
+
+        <!-- AI Summary Panel -->
+        <section class="ai-panel glass-card">
+            <div class="ai-header">
+                <div class="ai-icon-wrap">🤖</div>
+                <div>
+                    <h3>AI Performance Summary</h3>
+                    <p>Powered by Google Gemini</p>
+                </div>
+                <button id="refresh-summary" class="btn-secondary small" onclick="loadSummary()">🔄 Refresh</button>
+            </div>
+            <div id="ai-summary-text" class="ai-body">
+                <div class="ai-loading">
+                    <div class="shimmer-line"></div>
+                    <div class="shimmer-line short"></div>
+                    <div class="shimmer-line"></div>
+                    <div class="shimmer-line short"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const datasetId = "{{ dataset_id }}";
+
+        // Load history dropdown
+        async function loadHistory() {
+            try {
+                const res = await fetch("/api/history");
+                const data = await res.json();
+                const select = document.getElementById("history-select");
+                select.innerHTML = "";
+                if (data.length === 0) {
+                    select.innerHTML = "<option value=''>No uploads yet</option>";
+                    select.disabled = true;
+                    return;
+                }
+
+                data.forEach(d => {
+                    const dateStr = new Date(d.uploaded_at * 1000).toLocaleString();
+                    const option = document.createElement("option");
+                    option.value = d.id;
+                    option.textContent = `${d.filename} (${dateStr})`;
+                    if (d.id == datasetId) {
+                        option.selected = true;
+                    }
+                    select.appendChild(option);
+                });
+
+                select.addEventListener("change", (e) => {
+                    const newId = e.target.value;
+                    if (newId) {
+                        window.location.href = `/dashboard?dataset_id=${newId}`;
+                    }
+                });
+            } catch (e) {
+                console.error("Failed to load history", e);
+            }
+        }
+
+        window.addEventListener("DOMContentLoaded", () => {
+            loadHistory();
+        });
+    </script>
+    <script src="/static/dashboard.js"></script>
+</body>
+
+</html>

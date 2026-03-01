@@ -1,0 +1,31 @@
+date,day_of_week,total_revenue,total_orders,avg_order_value,top_item_1,top_item_2,top_item_3,breakfast_revenue,lunch_revenue,dinner_revenue,new_customers,returning_customers,cancelled_orders,discount_given,staff_count,table_turnover_rate,peak_hour,weather,notes
+2026-01-01,Thursday,4520.50,68,66.48,Grilled Chicken Sandwich,Mango Smoothie,Cheese Fries,820.00,1650.50,2050.00,22,46,3,120.00,8,3.2,19:00,Sunny,New Year's Day - high footfall
+2026-01-02,Friday,5230.75,82,63.79,Paneer Tikka,Butter Naan,Mango Lassi,910.00,1980.75,2340.00,30,52,2,180.00,9,3.8,20:00,Cloudy,Weekend rush started early
+2026-01-03,Saturday,6150.00,95,64.74,Biryani Special,Paneer Tikka,Gulab Jamun,750.00,2200.00,3200.00,38,57,4,220.00,10,4.1,20:00,Sunny,Best Saturday this month
+2026-01-04,Sunday,5870.25,88,66.71,Biryani Special,Butter Chicken,Naan,680.00,2100.25,3090.00,28,60,3,195.00,10,3.9,13:00,Sunny,Family lunch crowd heavy
+2026-01-05,Monday,3120.00,48,65.00,Grilled Chicken Sandwich,Caesar Salad,Fresh Lime Soda,620.00,1380.00,1120.00,12,36,1,80.00,6,2.5,13:00,Rainy,Slow Monday
+2026-01-06,Tuesday,3450.50,52,66.36,Paneer Tikka,Masala Chai,Cheese Fries,590.00,1460.50,1400.00,14,38,2,95.00,6,2.7,13:00,Cloudy,Normal day
+2026-01-07,Wednesday,3680.00,56,65.71,Butter Chicken,Naan,Mango Smoothie,610.00,1520.00,1550.00,16,40,1,100.00,7,2.9,13:00,Sunny,Mid-week good turnout
+2026-01-08,Thursday,4100.00,63,65.08,Grilled Chicken Sandwich,Biryani Special,Gulab Jamun,780.00,1620.00,1700.00,18,45,2,110.00,7,3.1,19:00,Sunny,Pre-weekend pickup
+2026-01-09,Friday,5410.00,84,64.40,Biryani Special,Paneer Tikka,Mango Lassi,870.00,2050.00,2490.00,32,52,3,190.00,9,3.9,20:00,Cloudy,Strong Friday
+2026-01-10,Saturday,6420.50,98,65.52,Biryani Special,Butter Chicken,Gulab Jamun,710.00,2310.50,3400.00,41,57,5,240.00,11,4.3,20:00,Sunny,Best day of week
+2026-01-11,Sunday,5990.00,91,65.82,Butter Chicken,Naan,Kheer,660.00,2190.00,3140.00,29,62,3,210.00,10,4.0,13:00,Sunny,Brunch specials performed well
+2026-01-12,Monday,2980.00,46,64.78,Caesar Salad,Fresh Lime Soda,Masala Chai,580.00,1280.00,1120.00,10,36,2,75.00,6,2.4,12:00,Rainy,Rain hurt footfall
+2026-01-13,Tuesday,3310.50,50,66.21,Paneer Tikka,Cheese Fries,Mango Smoothie,570.00,1390.50,1350.00,13,37,1,88.00,6,2.6,13:00,Cloudy,Steady day
+2026-01-14,Wednesday,3720.00,57,65.26,Grilled Chicken Sandwich,Butter Naan,Fresh Lime Soda,620.00,1540.00,1560.00,17,40,2,102.00,7,2.8,13:00,Sunny,Midweek uptick
+2026-01-15,Thursday,4250.00,65,65.38,Biryani Special,Paneer Tikka,Gulab Jamun,800.00,1650.00,1800.00,20,45,2,115.00,8,3.2,19:00,Sunny,Strong Thursday
+2026-01-16,Friday,5560.00,86,64.65,Biryani Special,Butter Chicken,Mango Lassi,890.00,2120.00,2550.00,33,53,4,195.00,9,3.9,20:00,Sunny,Huge evening crowd
+2026-01-17,Saturday,6600.00,101,65.35,Biryani Special,Paneer Tikka,Kheer,730.00,2370.00,3500.00,43,58,5,250.00,11,4.4,20:00,Sunny,Record Saturday
+2026-01-18,Sunday,6100.00,93,65.59,Butter Chicken,Biryani Special,Gulab Jamun,670.00,2230.00,3200.00,31,62,3,215.00,10,4.1,13:00,Cloudy,Family specials sold out
+2026-01-19,Monday,3050.00,47,64.89,Caesar Salad,Masala Chai,Fresh Lime Soda,560.00,1310.00,1180.00,11,36,1,77.00,6,2.4,12:00,Rainy,Very slow Monday
+2026-01-20,Tuesday,3480.00,53,65.66,Grilled Chicken Sandwich,Mango Smoothie,Cheese Fries,580.00,1440.00,1460.00,14,39,2,90.00,6,2.7,13:00,Cloudy,Average Tuesday
+2026-01-21,Wednesday,3750.00,57,65.79,Paneer Tikka,Butter Naan,Mango Lassi,630.00,1560.00,1560.00,17,40,1,104.00,7,2.9,13:00,Sunny,Good midweek
+2026-01-22,Thursday,4320.00,66,65.45,Biryani Special,Grilled Chicken Sandwich,Gulab Jamun,810.00,1680.00,1830.00,19,47,2,118.00,8,3.3,19:00,Sunny,Pre-weekend boost
+2026-01-23,Friday,5490.00,85,64.59,Biryani Special,Butter Chicken,Naan,875.00,2095.00,2520.00,31,54,3,192.00,9,4.0,20:00,Sunny,Another strong Friday
+2026-01-24,Saturday,6350.00,97,65.46,Biryani Special,Paneer Tikka,Kheer,720.00,2280.00,3350.00,40,57,4,238.00,11,4.2,20:00,Partly Cloudy,Near-record Saturday
+2026-01-25,Sunday,5950.00,90,66.11,Butter Chicken,Biryani Special,Gulab Jamun,650.00,2150.00,3150.00,27,63,3,208.00,10,4.0,13:00,Sunny,Good Sunday
+2026-01-26,Monday,2900.00,44,65.91,Caesar Salad,Fresh Lime Soda,Masala Chai,540.00,1230.00,1130.00,9,35,2,72.00,6,2.3,12:00,Rainy,Worst Monday this month
+2026-01-27,Tuesday,3400.00,52,65.38,Grilled Chicken Sandwich,Mango Smoothie,Cheese Fries,575.00,1425.00,1400.00,14,38,1,88.00,6,2.6,13:00,Cloudy,
+2026-01-28,Wednesday,3690.00,56,65.89,Paneer Tikka,Butter Naan,Fresh Lime Soda,615.00,1525.00,1550.00,16,40,1,101.00,7,2.8,13:00,Sunny,
+2026-01-29,Thursday,4180.00,64,65.31,Biryani Special,Grilled Chicken Sandwich,Gulab Jamun,790.00,1640.00,1750.00,19,45,2,112.00,7,3.1,19:00,Sunny,
+2026-01-30,Friday,5300.00,83,63.86,Biryani Special,Paneer Tikka,Mango Lassi,855.00,2010.00,2435.00,30,53,3,185.00,9,3.8,20:00,Sunny,

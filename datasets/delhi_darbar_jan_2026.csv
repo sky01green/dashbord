@@ -1,0 +1,31 @@
+date,day_of_week,total_revenue,total_orders,avg_order_value,top_item_1,top_item_2,top_item_3,breakfast_revenue,lunch_revenue,dinner_revenue,new_customers,returning_customers,cancelled_orders,discount_given,staff_count,table_turnover_rate,peak_hour,weather,notes
+2026-01-01,Thursday,26416.2,42,628.96,Dal Makhani,Gulab Jamun,Garlic Naan,3186.88,9718.15,13511.17,16,26,3,963.86,6,2.7,14:00,Clear,Corporate lunch orders
+2026-01-02,Friday,20497.08,32,640.53,Gulab Jamun,Dal Makhani,Paneer Tikka,3068.71,6799.98,10628.39,14,18,1,142.58,9,4.7,19:00,Rainy,Slow morning
+2026-01-03,Saturday,39470.53,63,626.52,Dal Makhani,Butter Chicken,Paneer Tikka,4116.4,17711.45,17642.68,19,44,0,1452.98,6,2.3,20:00,Clear,Festival day
+2026-01-04,Sunday,42395.35,67,632.77,Butter Chicken,Gulab Jamun,Garlic Naan,7040.28,17097.78,18257.29,28,39,2,1580.21,10,2.4,20:00,Rainy,Weekend rush
+2026-01-05,Monday,23853.44,38,627.72,Gulab Jamun,Garlic Naan,Dal Makhani,3643.76,7493.14,12716.54,19,19,1,291.6,8,3.1,21:00,Rainy,Festival day
+2026-01-06,Tuesday,20249.13,32,632.79,Butter Chicken,Garlic Naan,Paneer Tikka,4001.73,8116.11,8131.29,15,17,3,340.65,9,4.9,14:00,Humid,Busy evening
+2026-01-07,Wednesday,25349.39,40,633.73,Butter Chicken,Paneer Tikka,Gulab Jamun,4286.05,10363.0,10700.34,9,31,1,1166.03,12,2.8,20:00,Clear,Busy evening
+2026-01-08,Thursday,25253.27,40,631.33,Dal Makhani,Garlic Naan,Paneer Tikka,4020.02,9880.29,11352.96,14,26,0,936.7,8,3.2,19:00,Humid,Weekend rush
+2026-01-09,Friday,22819.68,36,633.88,Gulab Jamun,Paneer Tikka,Butter Chicken,2623.54,9350.26,10845.88,8,28,2,520.63,10,3.4,13:00,Cloudy,Weekend rush
+2026-01-10,Saturday,35554.66,56,634.9,Dal Makhani,Paneer Tikka,Butter Chicken,4116.11,13856.79,17581.76,21,35,0,1013.62,10,4.5,13:00,Rainy,Normal day
+2026-01-11,Sunday,32428.95,51,635.86,Garlic Naan,Paneer Tikka,Gulab Jamun,3720.83,13352.15,15355.97,23,28,3,1495.7,12,4.7,20:00,Sunny,Festival day
+2026-01-12,Monday,22406.16,35,640.18,Gulab Jamun,Butter Chicken,Garlic Naan,4419.14,7443.03,10543.99,9,26,2,883.87,12,4.8,20:00,Rainy,Weekend rush
+2026-01-13,Tuesday,20996.09,33,636.25,Butter Chicken,Gulab Jamun,Garlic Naan,3042.56,8552.23,9401.3,10,23,3,68.78,12,2.0,13:00,Sunny,Festival day
+2026-01-14,Wednesday,24094.43,38,634.06,Gulab Jamun,Dal Makhani,Garlic Naan,3396.99,9163.42,11534.02,19,19,2,644.04,6,2.3,14:00,Sunny,Slow morning
+2026-01-15,Thursday,21271.51,34,625.63,Paneer Tikka,Dal Makhani,Gulab Jamun,3491.35,8005.25,9774.91,9,25,3,268.63,11,4.6,13:00,Sunny,Normal day
+2026-01-16,Friday,25631.08,41,625.15,Gulab Jamun,Butter Chicken,Dal Makhani,4853.72,9009.47,11767.89,10,31,0,696.94,9,4.6,20:00,Humid,Slow morning
+2026-01-17,Saturday,44638.28,71,628.71,Paneer Tikka,Butter Chicken,Dal Makhani,5564.87,18972.2,20101.21,32,39,0,840.79,8,2.3,21:00,Rainy,Corporate lunch orders
+2026-01-18,Sunday,39770.91,63,631.28,Butter Chicken,Garlic Naan,Dal Makhani,6342.1,17135.96,16292.85,32,31,0,1498.7,4,3.6,19:00,Cloudy,Weekend rush
+2026-01-19,Monday,25722.87,41,627.39,Paneer Tikka,Garlic Naan,Gulab Jamun,3605.06,9823.09,12294.72,11,30,1,77.56,6,3.3,14:00,Sunny,Slow morning
+2026-01-20,Tuesday,20100.62,32,628.14,Gulab Jamun,Dal Makhani,Butter Chicken,3760.28,6058.49,10281.85,12,20,1,697.69,6,5.0,19:00,Sunny,Slow morning
+2026-01-21,Wednesday,20521.92,32,641.31,Butter Chicken,Gulab Jamun,Paneer Tikka,3868.29,6457.44,10196.19,9,23,0,609.25,6,4.5,21:00,Cloudy,Weekend rush
+2026-01-22,Thursday,21706.62,34,638.43,Butter Chicken,Dal Makhani,Gulab Jamun,2712.18,7740.66,11253.78,15,19,0,807.36,4,4.3,20:00,Humid,Corporate lunch orders
+2026-01-23,Friday,21720.0,34,638.82,Paneer Tikka,Butter Chicken,Gulab Jamun,2216.29,7537.06,11966.65,17,17,2,725.06,4,2.2,19:00,Humid,Normal day
+2026-01-24,Saturday,32326.52,51,633.85,Garlic Naan,Dal Makhani,Gulab Jamun,3731.71,12746.64,15848.17,13,38,2,686.52,9,4.8,21:00,Humid,Weekend rush
+2026-01-25,Sunday,38528.96,61,631.62,Garlic Naan,Dal Makhani,Paneer Tikka,7470.91,15499.46,15558.59,31,30,2,750.28,5,4.6,21:00,Clear,Slow morning
+2026-01-26,Monday,25029.84,40,625.75,Dal Makhani,Gulab Jamun,Paneer Tikka,3131.98,7953.0,13944.86,12,28,0,1.29,11,4.3,14:00,Humid,Normal day
+2026-01-27,Tuesday,27218.04,43,632.98,Butter Chicken,Garlic Naan,Gulab Jamun,5261.93,10709.32,11246.79,21,22,1,1098.36,6,4.1,20:00,Cloudy,Weekend rush
+2026-01-28,Wednesday,25493.53,40,637.34,Butter Chicken,Garlic Naan,Gulab Jamun,2639.63,11264.18,11589.72,11,29,1,1081.56,5,3.3,13:00,Rainy,Festival day
+2026-01-29,Thursday,23552.07,37,636.54,Garlic Naan,Gulab Jamun,Butter Chicken,4530.72,9889.26,9132.09,12,25,1,974.48,6,3.3,21:00,Sunny,Festival day
+2026-01-30,Friday,25464.99,40,636.62,Butter Chicken,Dal Makhani,Gulab Jamun,4210.81,9541.78,11712.4,14,26,2,925.55,8,2.8,14:00,Sunny,Corporate lunch orders

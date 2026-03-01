@@ -1,0 +1,31 @@
+date,day_of_week,total_revenue,total_orders,avg_order_value,top_item_1,top_item_2,top_item_3,breakfast_revenue,lunch_revenue,dinner_revenue,new_customers,returning_customers,cancelled_orders,discount_given,staff_count,table_turnover_rate,peak_hour,weather,notes
+2026-02-01,Sunday,16088.49,160,100.55,Misal Pav,Pav Bhaji,Vada Pav,2830.33,5459.56,7798.6,80,80,0,289.29,5,4.3,21:00,Humid,Corporate lunch orders
+2026-02-02,Monday,9788.15,97,100.91,Pani Puri,Bombay Sandwich,Vada Pav,1507.88,3323.22,4957.05,39,58,2,401.43,11,3.7,19:00,Clear,Festival day
+2026-02-03,Tuesday,11395.04,113,100.84,Bombay Sandwich,Vada Pav,Pav Bhaji,1959.59,4289.15,5146.3,56,57,3,115.92,8,4.0,14:00,Cloudy,Corporate lunch orders
+2026-02-04,Wednesday,12695.52,126,100.76,Vada Pav,Pani Puri,Bombay Sandwich,2269.5,4312.15,6113.87,45,81,0,358.85,6,3.6,21:00,Clear,Corporate lunch orders
+2026-02-05,Thursday,11732.94,117,100.28,Vada Pav,Pav Bhaji,Misal Pav,2226.09,4587.97,4918.88,33,84,0,585.82,4,3.6,14:00,Clear,Corporate lunch orders
+2026-02-06,Friday,11877.77,118,100.66,Pani Puri,Pav Bhaji,Misal Pav,1642.55,4484.97,5750.25,30,88,0,57.86,7,3.0,13:00,Sunny,Festival day
+2026-02-07,Saturday,17400.53,174,100.0,Pani Puri,Pav Bhaji,Misal Pav,2680.38,6743.05,7977.1,86,88,3,697.21,11,4.9,20:00,Humid,Normal day
+2026-02-08,Sunday,18320.02,183,100.11,Pav Bhaji,Vada Pav,Bombay Sandwich,3237.4,7045.47,8037.15,74,109,2,702.17,4,3.1,14:00,Sunny,Festival day
+2026-02-09,Monday,12553.4,125,100.43,Pani Puri,Pav Bhaji,Vada Pav,1398.42,4494.06,6660.92,58,67,0,141.87,11,4.8,20:00,Humid,Weekend rush
+2026-02-10,Tuesday,11855.55,118,100.47,Bombay Sandwich,Pav Bhaji,Vada Pav,1981.97,4507.84,5365.74,37,81,3,326.94,10,2.8,13:00,Sunny,Weekend rush
+2026-02-11,Wednesday,10366.26,103,100.64,Vada Pav,Pani Puri,Misal Pav,2012.02,4191.47,4162.77,37,66,2,223.46,11,3.2,13:00,Sunny,Festival day
+2026-02-12,Thursday,10308.43,103,100.08,Vada Pav,Pani Puri,Misal Pav,1214.87,3783.07,5310.49,52,51,0,186.28,11,4.1,19:00,Rainy,Festival day
+2026-02-13,Friday,11553.55,115,100.47,Vada Pav,Misal Pav,Bombay Sandwich,2047.26,4830.22,4676.07,38,77,3,548.34,4,3.3,14:00,Clear,Corporate lunch orders
+2026-02-14,Saturday,15926.4,159,100.17,Misal Pav,Bombay Sandwich,Pav Bhaji,2184.54,6422.56,7319.3,41,118,1,505.46,6,2.2,21:00,Sunny,Festival day
+2026-02-15,Sunday,21198.36,211,100.47,Vada Pav,Pani Puri,Pav Bhaji,3091.4,9056.28,9050.68,89,122,1,472.14,10,3.4,19:00,Rainy,Corporate lunch orders
+2026-02-16,Monday,12180.74,121,100.67,Vada Pav,Pav Bhaji,Bombay Sandwich,2403.27,4505.61,5271.86,55,66,3,189.46,9,3.0,20:00,Clear,Slow morning
+2026-02-17,Tuesday,11857.85,118,100.49,Vada Pav,Bombay Sandwich,Pav Bhaji,1888.25,3738.46,6231.14,45,73,1,83.53,5,3.0,19:00,Sunny,Busy evening
+2026-02-18,Wednesday,12003.95,120,100.03,Bombay Sandwich,Pav Bhaji,Misal Pav,2225.51,3877.05,5901.39,28,92,1,75.23,12,2.4,14:00,Humid,Weekend rush
+2026-02-19,Thursday,10455.24,104,100.53,Pani Puri,Bombay Sandwich,Vada Pav,1704.71,3323.26,5427.27,25,79,1,420.79,4,4.1,19:00,Humid,Festival day
+2026-02-20,Friday,11647.98,116,100.41,Pani Puri,Pav Bhaji,Bombay Sandwich,1307.45,4244.41,6096.12,32,84,0,319.01,12,3.6,19:00,Cloudy,Slow morning
+2026-02-21,Saturday,19677.46,196,100.4,Pav Bhaji,Vada Pav,Bombay Sandwich,2195.16,7606.07,9876.23,52,144,0,120.39,11,3.5,19:00,Cloudy,Slow morning
+2026-02-22,Sunday,17169.38,171,100.41,Pani Puri,Pav Bhaji,Vada Pav,3248.28,5300.06,8621.04,50,121,1,599.84,4,3.9,14:00,Cloudy,Weekend rush
+2026-02-23,Monday,13007.45,130,100.06,Pani Puri,Vada Pav,Pav Bhaji,1978.91,3997.69,7030.85,61,69,1,501.7,9,3.6,19:00,Humid,Festival day
+2026-02-24,Tuesday,11807.8,118,100.07,Misal Pav,Vada Pav,Pav Bhaji,1889.86,3669.4,6248.54,59,59,1,75.37,4,2.1,20:00,Humid,Corporate lunch orders
+2026-02-25,Wednesday,11070.86,110,100.64,Vada Pav,Misal Pav,Pav Bhaji,1946.69,4820.43,4303.74,40,70,2,370.87,4,4.3,19:00,Cloudy,Busy evening
+2026-02-26,Thursday,11752.31,117,100.45,Vada Pav,Misal Pav,Bombay Sandwich,1776.42,3867.77,6108.12,50,67,0,303.95,6,3.5,21:00,Rainy,Normal day
+2026-02-27,Friday,11640.79,116,100.35,Misal Pav,Pani Puri,Pav Bhaji,1460.9,4892.06,5287.83,42,74,1,211.53,4,4.0,14:00,Clear,Weekend rush
+2026-02-28,Saturday,20949.13,209,100.24,Vada Pav,Pani Puri,Pav Bhaji,3322.54,6428.0,11198.59,92,117,0,466.3,12,3.7,14:00,Sunny,Weekend rush
+2026-03-01,Sunday,14466.2,144,100.46,Pav Bhaji,Pani Puri,Vada Pav,2856.86,6453.1,5156.24,43,101,0,50.89,12,3.5,20:00,Clear,Busy evening
+2026-03-02,Monday,9748.3,97,100.5,Vada Pav,Misal Pav,Pani Puri,1581.21,3842.46,4324.63,30,67,0,149.77,12,2.2,20:00,Cloudy,Normal day

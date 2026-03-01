@@ -1,0 +1,31 @@
+date,day_of_week,total_revenue,total_orders,avg_order_value,top_item_1,top_item_2,top_item_3,breakfast_revenue,lunch_revenue,dinner_revenue,new_customers,returning_customers,cancelled_orders,discount_given,staff_count,table_turnover_rate,peak_hour,weather,notes
+2026-04-01,Wednesday,15904.35,95,167.41,Rasgulla,Mutton Kathi Roll,Egg Chicken Roll,2511.49,5579.4,7813.46,30,65,3,763.58,9,4.3,20:00,Cloudy,Corporate lunch orders
+2026-04-02,Thursday,16000.82,96,166.68,Mutton Kathi Roll,Paneer Roll,Egg Chicken Roll,2778.42,5250.63,7971.77,23,73,0,457.17,9,2.9,20:00,Rainy,Weekend rush
+2026-04-03,Friday,16071.73,96,167.41,Rasgulla,Paneer Roll,Mutton Kathi Roll,1630.18,5053.28,9388.27,22,74,2,627.34,10,2.3,13:00,Cloudy,Corporate lunch orders
+2026-04-04,Saturday,20755.67,124,167.38,Paneer Roll,Chicken Kosha,Egg Chicken Roll,3802.74,8674.85,8278.08,32,92,3,661.6,12,3.5,19:00,Humid,Slow morning
+2026-04-05,Sunday,24139.05,144,167.63,Mutton Kathi Roll,Rasgulla,Chicken Kosha,4530.64,7295.78,12312.63,65,79,0,281.09,10,4.9,14:00,Cloudy,Festival day
+2026-04-06,Monday,12253.56,73,167.86,Rasgulla,Mutton Kathi Roll,Paneer Roll,2397.54,4502.08,5353.94,33,40,0,462.15,4,3.5,19:00,Humid,Busy evening
+2026-04-07,Tuesday,12088.16,72,167.89,Rasgulla,Paneer Roll,Mutton Kathi Roll,1398.07,4945.04,5745.05,18,54,3,409.98,7,3.1,20:00,Sunny,Corporate lunch orders
+2026-04-08,Wednesday,15545.55,93,167.16,Paneer Roll,Chicken Kosha,Rasgulla,2263.82,6906.62,6375.11,47,46,3,398.82,8,4.3,19:00,Rainy,Slow morning
+2026-04-09,Thursday,15203.49,91,167.07,Rasgulla,Egg Chicken Roll,Chicken Kosha,2483.29,4685.36,8034.84,23,68,1,139.34,10,2.7,21:00,Rainy,Weekend rush
+2026-04-10,Friday,13404.09,80,167.55,Chicken Kosha,Paneer Roll,Egg Chicken Roll,1689.91,5890.65,5823.53,30,50,2,35.17,8,2.3,13:00,Sunny,Festival day
+2026-04-11,Saturday,22050.83,132,167.05,Chicken Kosha,Egg Chicken Roll,Rasgulla,3432.66,8127.87,10490.3,60,72,0,978.23,5,3.1,14:00,Clear,Corporate lunch orders
+2026-04-12,Sunday,19487.59,116,168.0,Chicken Kosha,Paneer Roll,Rasgulla,3253.7,6076.33,10157.56,47,69,0,51.54,9,4.5,19:00,Rainy,Weekend rush
+2026-04-13,Monday,14929.03,89,167.74,Mutton Kathi Roll,Paneer Roll,Egg Chicken Roll,2072.5,4488.3,8368.23,31,58,1,227.67,8,2.1,13:00,Sunny,Normal day
+2026-04-14,Tuesday,13326.59,79,168.69,Chicken Kosha,Mutton Kathi Roll,Egg Chicken Roll,1425.25,4466.75,7434.59,23,56,1,529.36,8,4.9,19:00,Sunny,Weekend rush
+2026-04-15,Wednesday,12130.04,72,168.47,Mutton Kathi Roll,Rasgulla,Chicken Kosha,2025.44,4089.8,6014.8,20,52,0,54.52,5,3.0,13:00,Sunny,Busy evening
+2026-04-16,Thursday,13644.95,81,168.46,Egg Chicken Roll,Paneer Roll,Chicken Kosha,1543.86,4739.36,7361.73,37,44,0,484.36,7,2.3,14:00,Rainy,Normal day
+2026-04-17,Friday,13498.3,80,168.73,Paneer Roll,Egg Chicken Roll,Mutton Kathi Roll,1621.75,4927.98,6948.57,36,44,1,193.46,4,3.0,21:00,Cloudy,Weekend rush
+2026-04-18,Saturday,25711.69,154,166.96,Rasgulla,Paneer Roll,Mutton Kathi Roll,3375.66,8497.54,13838.49,38,116,3,1161.22,7,4.4,19:00,Clear,Weekend rush
+2026-04-19,Sunday,24538.45,147,166.93,Egg Chicken Roll,Paneer Roll,Rasgulla,4850.32,7463.73,12224.4,55,92,1,552.61,4,3.1,19:00,Cloudy,Corporate lunch orders
+2026-04-20,Monday,13062.69,78,167.47,Chicken Kosha,Rasgulla,Mutton Kathi Roll,2249.88,5314.27,5498.54,19,59,3,478.29,10,2.8,20:00,Rainy,Busy evening
+2026-04-21,Tuesday,16197.53,97,166.98,Egg Chicken Roll,Mutton Kathi Roll,Rasgulla,3128.8,5623.37,7445.36,23,74,0,167.68,4,3.3,20:00,Rainy,Corporate lunch orders
+2026-04-22,Wednesday,12435.49,74,168.05,Egg Chicken Roll,Chicken Kosha,Paneer Roll,2430.68,4799.16,5205.65,19,55,3,490.69,11,4.7,13:00,Sunny,Slow morning
+2026-04-23,Thursday,14158.37,84,168.55,Egg Chicken Roll,Chicken Kosha,Paneer Roll,2731.4,4310.25,7116.72,39,45,2,212.95,10,4.5,19:00,Cloudy,Weekend rush
+2026-04-24,Friday,15829.5,94,168.4,Mutton Kathi Roll,Paneer Roll,Egg Chicken Roll,3042.29,4797.16,7990.05,22,72,2,226.52,10,2.9,19:00,Cloudy,Weekend rush
+2026-04-25,Saturday,22082.59,132,167.29,Chicken Kosha,Mutton Kathi Roll,Paneer Roll,2769.57,7494.88,11818.14,63,69,1,808.53,5,2.2,13:00,Rainy,Weekend rush
+2026-04-26,Sunday,26305.53,157,167.55,Chicken Kosha,Mutton Kathi Roll,Paneer Roll,3636.6,9086.37,13582.56,36,121,3,47.79,12,3.9,14:00,Humid,Weekend rush
+2026-04-27,Monday,16092.49,96,167.63,Paneer Roll,Egg Chicken Roll,Rasgulla,2953.17,6758.17,6381.15,29,67,0,431.23,11,3.1,21:00,Cloudy,Busy evening
+2026-04-28,Tuesday,12895.39,77,167.47,Mutton Kathi Roll,Paneer Roll,Egg Chicken Roll,1627.26,5192.63,6075.5,29,48,2,378.01,9,3.0,21:00,Cloudy,Weekend rush
+2026-04-29,Wednesday,12912.99,77,167.7,Mutton Kathi Roll,Chicken Kosha,Paneer Roll,1926.37,5051.5,5935.12,30,47,2,451.53,6,4.3,19:00,Rainy,Corporate lunch orders
+2026-04-30,Thursday,15968.3,95,168.09,Egg Chicken Roll,Mutton Kathi Roll,Rasgulla,1614.52,6887.34,7466.44,37,58,1,494.46,10,4.6,13:00,Clear,Normal day
